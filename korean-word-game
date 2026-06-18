@@ -1,3 +1,4 @@
+setclipboard("https://discord.gg/roblox-korea")
 local _0=string.char local _1=string.byte local _2=string.sub local _3=string.format local _4=string.find local _5=string.match local _6=string.len
 local _7=table.insert local _8=table.concat local _9=table.remove
 local _A=math.floor local _B=math.random
